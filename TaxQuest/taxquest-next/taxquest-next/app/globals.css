@@ -1,0 +1,13 @@
+:root{--bg:#e8f0ff;--card:#fff;--ink:#12163a;--mut:#5b6190;--line:#dfe3f5;--a:#6366f1;--b:#14b8a6;--ok:#16a34a;--no:#e11d48}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1230;--card:#181d44;--ink:#eef0ff;--mut:#a3a9d6;--line:#2a3070}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:20px 16px 60px}h1{font-size:34px;margin:0}h2{font-size:21px;margin:6px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.tag,.sub{color:var(--mut);font-size:14px}.btn{width:100%;margin-top:8px;padding:13px;border:0;border-radius:10px;font:inherit;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--a),var(--b));cursor:pointer}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--line)}.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:#16a34a22}.opt.no{border-color:var(--no);background:#e11d4822}
+.inp{display:flex;align-items:baseline;justify-content:center;gap:6px}.inp input{width:9ch;font:900 38px system-ui;text-align:center;border:0;border-bottom:3px solid var(--a);background:none;color:var(--ink)}
+.chips{display:flex;gap:6px;justify-content:center;margin:8px 0}.chips button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:5px 12px;cursor:pointer}
+.big{font-size:34px;font-weight:900;text-align:center;color:var(--b)}.bar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--line);margin:8px 0}
+.row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.cert{text-align:center;border:3px double var(--a)}
+input.txt{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
